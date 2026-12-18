@@ -25,12 +25,7 @@ robots.txt     Crawler rules
 
 No build step is needed. Everything is plain static files.
 
-## Deploy on GitHub Pages
 
-1. Create a public repository named `Haider-Ali-786.github.io`.
-2. Upload all files from this folder to the repository and commit.
-3. Open **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
-4. The site goes live within a couple of minutes at https://haider-ali-786.github.io
 
 ## Contact form setup (one time)
 
@@ -41,14 +36,7 @@ Until it is activated, the form falls back to opening Gmail with the message rea
 
 WhatsApp buttons open a direct chat with the pre-filled message.
 
-## Customize
 
-Social links, profile details and other settings are at the bottom of `index.html`:
-
-- `SOCIAL` — add `linkedin` and `instagram` profile URLs; each icon appears once its link is set
-- `PROFILE` — add the university name to show it on the About card
-
-If the site address changes, update it in `index.html` (canonical, `og:url`, JSON-LD), `sitemap.xml` and `robots.txt`.
 
 ## Contact
 
